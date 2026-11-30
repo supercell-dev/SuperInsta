@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "changelog": "• Custom themes and improved dark contrast\n• All-in-one privacy toggle\n• Improved navigation and chat controls\n• Built-in update checker",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "changelog": "• Instant first-launch startup\n• Fixed first-launch crash loops on fresh installs\n• Reduced memory usage after startup\n• Stability and menu fixes",
   "downloadUrl": "https://github.com/supercell-dev/SuperInsta/releases/latest/download/SuperInsta.apk",
   "forceUpdate": false
 }
