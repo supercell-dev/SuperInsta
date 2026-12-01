@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "changelog": "• Direct in-app update download with progress indicator\n• Automatic installer launch and cache cleanup",
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "changelog": "• Standalone map picker, swipe-to-dismiss sheets, and redesigned About UI\n• Cleaner chat header preserving call controls and native chat themes\n• Story-only font picker, viewer search & watch alerts, 10 custom icons\n• Memory and performance optimizations",
   "downloadUrl": "https://github.com/supercell-dev/SuperInsta/releases/latest/download/SuperInsta.apk",
   "forceUpdate": false
 }
