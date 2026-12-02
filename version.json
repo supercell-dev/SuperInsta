@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "changelog": "• Resumable background updates with live progress and storage check\n• Fast hot-module update engine for future updates\n• Fixed map tiles, menu scrolling, Story fonts/keyboard, mentions, and chat transitions",
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "changelog": "• Restored DM Audio & Video Call buttons in conversations\n• Fixed global & conversation themes breaking apart or lagging when switching chats or themes\n• Fixed View Story Mentions extraction on Pando LiveTree stories\n• Fixed dynamic current version label & instant cache-busted update checks\n• Delivered as a fast ~16 MB background module update for v1.0.4 users",
   "downloadUrl": "https://github.com/supercell-dev/SuperInsta/releases/latest/download/SuperInsta.apk",
   "moduleUrl": "https://github.com/supercell-dev/SuperInsta/releases/latest/download/SuperInsta-module.apk",
-  "fullApkRequired": true,
+  "fullApkRequired": false,
   "forceUpdate": false
 }
