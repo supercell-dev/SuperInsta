@@ -1,7 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "changelog": "• Standalone map picker, swipe-to-dismiss sheets, and redesigned About UI\n• Cleaner chat header preserving call controls and native chat themes\n• Story-only font picker, viewer search & watch alerts, 10 custom icons\n• Memory and performance optimizations",
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "changelog": "• Resumable background updates with live progress and storage check\n• Fast hot-module update engine for future updates\n• Fixed map tiles, menu scrolling, Story fonts/keyboard, mentions, and chat transitions",
   "downloadUrl": "https://github.com/supercell-dev/SuperInsta/releases/latest/download/SuperInsta.apk",
+  "moduleUrl": "https://github.com/supercell-dev/SuperInsta/releases/latest/download/SuperInsta-module.apk",
+  "fullApkRequired": true,
   "forceUpdate": false
 }
